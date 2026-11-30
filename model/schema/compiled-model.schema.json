@@ -17,7 +17,12 @@
         "generator": {
           "type": "object",
           "required": ["name", "version"],
-          "properties": { "name": { "type": "string" }, "version": { "type": "string" } },
+          "description": "The compiler that built the model: which version of its behaviour, and the exact commit.",
+          "properties": {
+            "name": { "type": "string" },
+            "version": { "type": "string", "description": "The version of the compiler (package.json). It changes when a change to the compiler changes what it publishes for the same inputs." },
+            "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$", "description": "The commit of the compiler that built this model. Absent when the build was not made from a clean checkout." }
+          },
           "additionalProperties": false
         },
         "structure": {
@@ -81,14 +86,14 @@
           "valueTypes": { "type": "array", "items": { "type": "string" }, "description": "Distinct value types used, sorted." },
           "files": {
             "type": "object",
-            "description": "Paths relative to the model folder; mappings are null when the criterion has a shape the mapping generators do not support yet.",
+            "description": "Paths relative to the model folder. Every criterion has both mappings: a criterion whose mapping cannot be generated fails the build.",
             "required": ["instanceSchema", "instanceExample", "compiled", "requestMapping", "responseMapping"],
             "properties": {
               "instanceSchema": { "type": "string" },
               "instanceExample": { "type": "string" },
               "compiled": { "type": "string" },
-              "requestMapping": { "type": ["string", "null"] },
-              "responseMapping": { "type": ["string", "null"] }
+              "requestMapping": { "type": "string" },
+              "responseMapping": { "type": "string" }
             },
             "additionalProperties": false
           }
