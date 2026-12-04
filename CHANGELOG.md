@@ -15,7 +15,7 @@ Main new features:
 
 GitHub issues
 
-* **Fix GitHub issue #356** (reopened)
+* **Fix GitHub issue #356**
   * Inconsistency between eCertis and ESPD
 
 * **Fix GitHub issue #386**
