@@ -11,7 +11,7 @@ The files in this release candidate carry version `5.0.0`, the version that the 
 * Data model migrated from Excel to JSON (`criterion/espd-edm.json`)
 * Criterion code list replaced by the Exclusion Ground and Selection Criterion code lists
 * Harmonisation with eCertis UUIDs
-* `codelists/codelists.json`: a machine-readable index of all code lists, with their versions and sources;
+* `codelists/codelists.json`: a machine-readable index of all code lists, with their versions and sources
 * Upgrade to UBL 2.4 distribution files in `schemas/`
 * Schematron and XSL validation files in `validation/`
 * Enhanced models for Demo site
@@ -55,9 +55,6 @@ Download the source code below, or fetch individual files by tag, for example:
 `https://raw.githubusercontent.com/OP-TED/ESPD-EDM/v5.0.0-rc.1/codelists/EOIDType.gc`
 
 These addresses keep working while 5.0.0 is finalised.
-
-
-Each repository is tagged `v5.0.0-rc.1` at that commit.
 
 ## Feedback
 
